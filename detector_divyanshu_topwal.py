@@ -124,8 +124,7 @@ def main(input_file, output_file):
             writer = csv.writer(outfile)
             writer.writerow(['record_id', 'redacted_data_json', 'is_pii'])
 
-            # **FIX:** Instead of hardcoding column names, we get them from the file.
-            # This makes the script work even if the headers are different.
+            
             if not reader.fieldnames or len(reader.fieldnames) < 2:
                 print("Error: CSV file must have at least two columns.")
                 return
